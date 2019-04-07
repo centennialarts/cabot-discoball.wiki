@@ -4,3 +4,4 @@ Welcome to the cabot-discoball wiki!
 2. Using caBot-discoball Module
 3. Fork You a copy 
 
+Contributors: 
